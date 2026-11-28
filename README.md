@@ -12,3 +12,6 @@
 
 | Google Meet | Fer videotrucades | Professors i treballadors |
 
+## 2. IMAP y POP3
+IMAP: Manté els correus al servidor i els sincronitza entre tots els dispositius.  
+POP3: Descarrega els correus al dispositiu i no els sincronitza habitualment.
