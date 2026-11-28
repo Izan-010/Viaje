@@ -1,8 +1,10 @@
 # Viaje
-Practica del viaje 
+Herramienta	Propósito	Público
+Gmail	Enviar y recibir correos	Estudiantes y empresas
+Google Drive	Guardar archivos	Estudiantes y trabajadores
+Google Maps	Consultar mapas y rutas	Viajeros
+Google Calendar	Organizar eventos	Todo el mundo
+Google Sheets	Crear hojas de cálculo	Estudiantes y empresas
+Google Meet	Realizar videollamadas	Profesores y trabajadores
 
-Ruta del viaje es Londres a Birmingham, de Birmingham a Manchester, de Manchester a Liverpool, y de Liverpool a Londres para cojer el avión de vuelta
 
-El link de la carpeta para ver todo es este:
-
-https://drive.google.com/drive/folders/1Y0FYBYhjLVlT7tx5PZF5Ydd4OzC50wwj?usp=drive_link
