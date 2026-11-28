@@ -64,6 +64,7 @@ https://docs.google.com/spreadsheets/d/1vGEMX2bnnIkqOMsSXYpc2SbLfu2IRv_KWXoVGUT-
 <img width="1920" height="1200" alt="Captura de pantalla 2026-11-28 175636" src="https://github.com/user-attachments/assets/c104d64d-e7e6-4889-91bb-556150693bf1"/>
 <img width="1920" height="1200" alt="Captura de pantalla 2026-11-28 175749" src="https://github.com/user-attachments/assets/a0931af4-3622-4b89-99b2-4ca65718ddca"/>
 <img width="1920" height="1200" alt="Captura de pantalla 2026-11-28 175829" src="https://github.com/user-attachments/assets/1b9febe1-6021-485f-b8d7-2452d1073ec8"/>
+
 ## 10. Permisos y seguridad
 
 Els permisos permeten controlar qui pot veure o modificar el nostre calendari i els documents compartits.
