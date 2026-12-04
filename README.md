@@ -10,8 +10,8 @@
 | **Google Tasks** | Gestió de llistes de tasques pendents amb dates límit. | Usuaris que busquen productivitat personal. |
 
 ## 2. IMAP y POP3
-IMAP: Manté els correus al servidor i els sincronitza entre tots els dispositius.  
-POP3: Descarrega els correus al dispositiu i no els sincronitza habitualment.
+**IMAP**: Manté els correus al servidor i els sincronitza entre tots els dispositius.  
+**POP3**: Descarrega els correus al dispositiu i no els sincronitza habitualment.
 
 ## 3. Configuración de Gmail
 **Las etiquetas del Puig**
